@@ -1,4 +1,4 @@
-"""Р¤РѕСЂРјРёСЂРѕРІР°РЅРёРµ РѕС‚С‡С‘С‚Р°."""
+"""Формирование отчёта."""
 
 
 def build_report(title):
@@ -7,3 +7,6 @@ def build_report(title):
     lines.append(title)
     lines.append("=" * 40)
     return "\n".join(lines)
+
+
+IMPORTANT_CONSTANT = 42
